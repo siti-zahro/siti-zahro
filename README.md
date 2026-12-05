@@ -14,7 +14,7 @@ And I share my progression of **self-project** in this GitHub profile of mine.
 In the meantime, I’m currently focused on improving my analytical skills.   
 Feel free to check out my detailed *work experience* directly on my **[website](https://szahra.framer.website/)** ya!
 
-🛠️Tools   
+🛠️ **Tools**   
 Language: SQL, Python   
 Database: Google BigQuery, PostgreSQL, MySQL   
 Visualization: PowerBI, Tableau   
