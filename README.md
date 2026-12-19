@@ -15,10 +15,11 @@ In the meantime, I’m currently focused on improving my analytical skills.
 Feel free to check out my detailed *work experience* directly on my **[website](https://szahra.framer.website/)** ya!
 
 🛠️ **Tools**   
-Language: SQL, Python   
-Database: Google BigQuery, PostgreSQL, MySQL   
-Visualization: PowerBI, Tableau   
-Spreadsheet: Excel, Google Sheets   
+Core Language:   SQL, Python
+Database Google: BigQuery, PostgreSQL, MySQL, SSMS
+Visualization:   PowerBI, Tableau, PowerApps
+Spreadsheet:     Spreadsheet, Excel, Google Sheets
+Automation:      UiPath RPA, Power Automate   
 
 📫 Kindly reach me on [LinkedIn](https://www.linkedin.com/in/siti-zahro/) or zahrasiti016@gmail.com.
 
